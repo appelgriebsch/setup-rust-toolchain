@@ -31,6 +31,13 @@ jobs:
           - "nightly"
           - "beta"
           - "stable"
+        exclude:
+        - os: macos-latest
+          rust: "1.66"
+        - os: macos-latest
+          rust: nightly
+        - os: macos-latest
+          rust: beta
     steps:
       - uses: actions/checkout@v7.0.1
 
